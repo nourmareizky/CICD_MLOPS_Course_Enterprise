@@ -1,4 +1,4 @@
-#Hanya menaikkan kode-kode dan tidak push file file berikut
+
 venv/
 __pycache__/
 models/*.pkl
